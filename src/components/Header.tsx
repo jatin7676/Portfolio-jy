@@ -34,9 +34,9 @@ const Header = () => {
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             <button onClick={() => scrollToSection('about')} className="nav-link">About</button>
-            <button onClick={() => scrollToSection('skills')} className="nav-link">Skills</button>
-            <button onClick={() => scrollToSection('projects')} className="nav-link">Projects</button>
             <button onClick={() => scrollToSection('experience')} className="nav-link">Experience</button>
+            <button onClick={() => scrollToSection('projects')} className="nav-link">Projects</button>
+            <button onClick={() => scrollToSection('skills')} className="nav-link">Skills</button>
             <button onClick={() => scrollToSection('contact')} className="btn-sm">Contact</button>
           </div>
 
@@ -55,9 +55,9 @@ const Header = () => {
             <div className="flex flex-col space-y-3 pt-4">
               <button onClick={() => scrollToSection('home')} className="nav-link text-left">Home</button>
               <button onClick={() => scrollToSection('about')} className="nav-link text-left">About</button>
-              <button onClick={() => scrollToSection('skills')} className="nav-link text-left">Skills</button>
-              <button onClick={() => scrollToSection('projects')} className="nav-link text-left">Projects</button>
               <button onClick={() => scrollToSection('experience')} className="nav-link text-left">Experience</button>
+              <button onClick={() => scrollToSection('projects')} className="nav-link text-left">Projects</button>
+              <button onClick={() => scrollToSection('skills')} className="nav-link text-left">Skills</button>
               <button onClick={() => scrollToSection('contact')} className="nav-link text-left">Contact</button>
             </div>
           </div>

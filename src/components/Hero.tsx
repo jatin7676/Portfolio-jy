@@ -22,6 +22,10 @@ const Hero = () => {
               Hi, I'm Jatin Yadav<span className="text-accent">.</span>
             </h1>
 
+            <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed max-w-lg animate-rise-1">
+              Software Engineer at <span className="text-ink font-medium">National Australia Bank (NAB)</span> &middot; B.Tech CSE graduate from NSUT (7.95 CGPA).
+            </p>
+
             <div className="mt-8 flex flex-col sm:flex-row gap-3 animate-rise-2">
               <button onClick={() => scrollToSection('projects')} className="btn-primary group">
                 Explore my work
@@ -56,14 +60,14 @@ const Hero = () => {
                   <p className="mt-3 text-muted">
                     <span className="text-accent">$</span> cat about.txt
                   </p>
-                  <p className="text-ink">Full-stack developer</p>
-                  <p className="text-ink">CSE @ NSUT · Delhi, India</p>
+                  <p className="text-ink">Software Engineer @ NAB</p>
+                  <p className="text-ink">B.Tech CSE, NSUT &middot; 7.95 CGPA</p>
                   <p className="mt-3 text-muted">
                     <span className="text-accent">$</span> status
                   </p>
                   <p className="text-ink flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-[#8bbf7a] animate-pulse" />
-                    Available for opportunities
+                    Building AI &amp; full-stack systems
                     <span className="inline-block w-2 h-4 bg-ink/70 animate-pulse" />
                   </p>
                 </div>

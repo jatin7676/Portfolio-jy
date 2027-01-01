@@ -1,4 +1,3 @@
-import { Award, ExternalLink } from 'lucide-react';
 import Reveal from './Reveal';
 import Carousel from './Carousel';
 
@@ -6,55 +5,42 @@ const Skills = () => {
   const skillCategories = [
     {
       title: 'Programming Languages',
-      skills: ['Java', 'C/C++', 'TypeScript', 'HTML', 'CSS', 'JavaScript'],
+      skills: ['Java', 'JavaScript', 'TypeScript', 'C++', 'SQL', 'HTML', 'CSS'],
     },
     {
-      title: 'Frameworks & Databases',
+      title: 'Frameworks',
       skills: [
-        'Spring Boot', 'Spring MVC', 'Spring Security', 'Spring Data JPA',
-        'React.js', 'Next.js', 'Node.js', 'Express.js',
-        'MySQL', 'PostgreSQL', 'MongoDB', 'Hydra-DB',
+        'Spring Boot', 'Spring Security', 'Spring Data JPA', 'Spring MVC', 'Hibernate',
+        'React.js', 'Next.js', 'Tailwind CSS', 'REST APIs',
+        'Node.js', 'Express.js', 'NestJS',
       ],
     },
     {
-      title: 'Tools & IDEs',
-      skills: ['Git', 'GitHub', 'IntelliJ IDEA', 'VS Code', 'Docker', 'Postman'],
+      title: 'Testing',
+      skills: [
+        'Selenium WebDriver', 'TestNG', 'JUnit 5', 'Mockito',
+        'Test Automation', 'Regression Testing', 'Unit Testing', 'Postman',
+      ],
     },
     {
-      title: 'AI Tools',
-      skills: ['Claude Code', 'AI SDK', 'OpenAI API', 'Braintrust'],
+      title: 'AI & Agents',
+      skills: [
+        'LLMs', 'RAG', 'AI Agents', 'Prompt Engineering',
+        'Strands SDK', 'AWS Bedrock AgentCore', 'Claude LLM',
+        'Claude Code', 'Braintrust', 'Vercel AI SDK', 'OpenAI API',
+      ],
     },
     {
-      title: 'Fundamentals',
-      skills: ['DSA', 'DBMS', 'Operating Systems', 'Object-Oriented Programming'],
-    },
-  ];
-
-  const certifications = [
-    {
-      title: 'The Complete Full-Stack Web Development Bootcamp',
-      issuer: 'Udemy',
-      url: 'https://ude.my/UC-1739315a-9a9e-4dd9-bd7b-7624b9171953',
+      title: 'Databases',
+      skills: ['PostgreSQL', 'pgvector', 'MySQL', 'MongoDB', 'Supabase', 'HydraDB'],
     },
     {
-      title: 'Java Spring Framework, Spring Boot, Spring AI – Gen AI',
-      issuer: 'Udemy',
-      url: 'https://ude.my/UC-8a7eeb51-a416-4a60-8cbc-1fd9ee3a5735',
+      title: 'Developer Tools',
+      skills: ['Git', 'GitHub', 'Docker', 'Maven', 'Gradle', 'IntelliJ IDEA', 'VS Code'],
     },
     {
-      title: 'AI SDK v6 Crash Course Workshop',
-      issuer: 'Workshop',
-      url: 'https://drive.google.com/file/d/1xIN1_IQs7TXEIw9JDfWgo_-UX3iv7AT-/view?usp=sharing',
-    },
-    {
-      title: 'AI Coding for Real Engineers Cohort',
-      issuer: 'Cohort',
-      url: 'https://drive.google.com/file/d/1pKJ1NBVfgZFq_Us0c44tGyREMsVt5P6X/view?usp=sharing',
-    },
-    {
-      title: 'Postman Student Expert',
-      issuer: 'Postman',
-      url: '',
+      title: 'Concepts',
+      skills: ['Data Structures & Algorithms', 'OOP', 'Microservices', 'DBMS', 'Operating Systems'],
     },
   ];
 
@@ -66,7 +52,7 @@ const Skills = () => {
           <h2 className="mt-4 text-4xl md:text-5xl font-semibold tracking-tight">Skills &amp; expertise</h2>
         </div>
 
-        <Reveal className="mb-16">
+        <Reveal>
         <Carousel>
           {skillCategories.map((category, index) => (
             <div key={index} className="snap-center shrink-0 w-[80%] sm:w-[46%] lg:w-[300px] flex">
@@ -84,39 +70,6 @@ const Skills = () => {
           ))}
         </Carousel>
         </Reveal>
-
-        <div>
-          <h3 className="text-sm font-mono uppercase tracking-wider text-muted mb-6">Certifications</h3>
-          <div className="grid md:grid-cols-2 gap-4">
-            {certifications.map((cert, index) => {
-              const Wrapper = cert.url ? 'a' : 'div';
-              return (
-                <Reveal key={index} delay={(index % 2) * 90}>
-                <Wrapper
-                  {...(cert.url ? { href: cert.url, target: '_blank', rel: 'noreferrer' } : {})}
-                  className="card flex items-center gap-4 group"
-                >
-                  <div className="w-11 h-11 rounded-xl border border-line flex items-center justify-center shrink-0 group-hover:border-ink transition-colors">
-                    <Award size={18} className="text-accent" strokeWidth={1.75} />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <p className="text-sm font-semibold text-ink leading-snug group-hover:text-accent transition-colors">
-                      {cert.title}
-                    </p>
-                    <p className="text-xs font-mono uppercase tracking-wider text-muted mt-1">{cert.issuer}</p>
-                  </div>
-                  {cert.url && (
-                    <ExternalLink
-                      size={16}
-                      className="text-muted shrink-0 group-hover:text-accent transition-colors"
-                    />
-                  )}
-                </Wrapper>
-                </Reveal>
-              );
-            })}
-          </div>
-        </div>
       </div>
     </section>
   );

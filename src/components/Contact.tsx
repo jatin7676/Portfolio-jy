@@ -10,7 +10,7 @@ const Contact = () => {
   ];
 
   const contactInfo = [
-    { icon: Mail, label: 'Email', value: 'yadav2002jatin@email.com', href: 'mailto:yadav2002jatin@email.com' },
+    { icon: Mail, label: 'Email', value: 'yadav2002jatin@gmail.com', href: 'mailto:yadav2002jatin@gmail.com' },
     { icon: Phone, label: 'Phone', value: '+91 8882450049', href: 'tel:+918882450049' },
     { icon: MapPin, label: 'Location', value: 'Delhi, India', href: '#' }
   ];

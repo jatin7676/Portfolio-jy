@@ -4,6 +4,26 @@ import { ExternalLink, Github, Calendar } from 'lucide-react';
 const Projects = () => {
   const projects = [
     {
+      title: "FinPilot AI — Personal Financial Planning Platform",
+      description: "A personal financial planning, product comparison, and investment research platform for India. Combines a Java 21 and Spring Boot modular monolith with deterministic BigDecimal calculators (goals, FD, SIP), Flyway-managed PostgreSQL, and a bounded Spring AI (Google Gemini) assistant with read-only financial tool calling.",
+      technologies: ["Java 21", "Spring Boot", "Spring AI", "Google Gemini", "React", "TypeScript", "PostgreSQL", "Flyway"],
+      image: "/finpilot-ai.png",
+      liveUrl: "https://finpilot-ai-bcjy.onrender.com",
+      githubUrl: "https://github.com/jatin7676/FinPilot_AI",
+      featured: true,
+      date: "2026"
+    },
+    {
+      title: "Multi-Modal Agent — Text, Image & PDF Chat",
+      description: "A multimodal AI chat application powered by Google Gemini (gemini-2.5-flash) and Vercel AI SDK v6. Users can attach one or more images or PDFs alongside a text prompt and receive streamed responses grounded in the uploaded files.",
+      technologies: ["Next.js", "React 19", "TypeScript", "Vercel AI SDK v6", "Google Gemini", "Tailwind CSS"],
+      image: "/multi-modal-agent.png",
+      liveUrl: "https://multi-model-agent-nu.vercel.app",
+      githubUrl: "https://github.com/jatin7676/Multi-Model-Agent",
+      featured: true,
+      date: "2026"
+    },
+    {
       title: "SQL Agent — Natural Language to PostgreSQL",
       description: "An AI-powered app that lets users query a PostgreSQL database of startup unicorns using plain English. It generates and runs SQL, explains the query, and visualizes results with interactive charts.",
       technologies: ["Next.js", "Vercel AI SDK", "GPT-4o", "PostgreSQL", "TypeScript", "Tailwind CSS", "Recharts"],
@@ -14,9 +34,9 @@ const Projects = () => {
       date: "2025"
     },
     {
-      title: "RAG Agent — Knowledge Assistant",
-      description: "A Retrieval-Augmented Generation chatbot that answers strictly from its own knowledge base. Users teach it facts, which are embedded and stored, then retrieved to ground every response — ideal for support and personal knowledge tools.",
-      technologies: ["Next.js 14", "Vercel AI SDK", "OpenAI", "Drizzle ORM", "PostgreSQL + pgvector", "Tailwind CSS"],
+      title: "AI RAG Agent — Knowledge Assistant",
+      description: "A Retrieval-Augmented Generation chatbot built with the Vercel AI SDK and OpenAI, retrieving context from a PostgreSQL knowledge base of 1,000+ embedded document chunks with sub-second semantic search via pgvector. Implements ingestion, chunking, embedding generation, and similarity search with Drizzle ORM and streaming responses in Next.js 14.",
+      technologies: ["Next.js 14", "TypeScript", "Vercel AI SDK", "OpenAI", "Drizzle ORM", "PostgreSQL", "pgvector", "Tailwind CSS"],
       image: "/rag-agent.png",
       liveUrl: "https://rag-agent-six.vercel.app",
       githubUrl: "https://github.com/jatin7676/Rag_agent",
@@ -35,8 +55,8 @@ const Projects = () => {
 }
 ,{
   title: "Full-Stack Blog Platform",
-  description: "A scalable full-stack blog application with user authentication, role-based access, rich text content management, and media uploads. Supports secure CRUD operations, SEO-friendly pages, and optimized data fetching.",
-  technologies: ["Next.js", "NestJS", "PostgreSQL", "Supabase", "JWT", "Tailwind CSS"],
+  description: "A full-stack blog platform built with Next.js, NestJS, and MongoDB serving 3 user roles with JWT access and refresh-token authentication and role-based access control. Includes 20+ REST API operations across authentication, blog management, and media services with Supabase Storage for image uploads.",
+  technologies: ["Next.js", "NestJS", "MongoDB", "Supabase", "JWT", "Tailwind CSS"],
   image: "/blog.png",
   liveUrl: "https://blogs-application-frontend.vercel.app/",
   githubUrl: "https://github.com/jatin7676/Blogs-Application-Frontend",
@@ -66,6 +86,16 @@ const Projects = () => {
     }
     ,
 
+    {
+      title: "NPTEL Data Analytics Quiz Trainer",
+      description: "An interactive Next.js quiz trainer built from an extracted PDF question bank covering 12 weeks of NPTEL coursework. Supports ordered and shuffled modes, anytime test submission, score breakdowns, and post-quiz answer explanations.",
+      technologies: ["Next.js", "React 19", "TypeScript", "Tailwind CSS", "pdf-parse"],
+      image: "/nptel-quiz.png",
+      liveUrl: "https://nptel-data-analytic-quiz.vercel.app",
+      githubUrl: "https://github.com/jatin7676/Nptel-Data-Analytic-Quiz",
+      featured: false,
+      date: "2026"
+    },
     {
       title: "Country Info App",
       description: "A responsive web application built with Next.js to display real-time information about countries. Users can search by country name and view details like population, capital, region, and flags. Includes API error handling and optimized loading states.",
